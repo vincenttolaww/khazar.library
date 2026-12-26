@@ -16,19 +16,19 @@
 <body>
 <header><h1>Nuray - Java, HTML və CSS taskları</h1><p>Müəllim üçün bütün işlərin nümayiş səhifəsi</p></header>
 <main>
-    <h2>HTML və CSS taskları - birbaşa açın</h2>
+    <h2>HTML və CSS taskları - UI və kod</h2>
     <div class="grid">
-        <article class="card"><h3>Task 1 - Universitetlər</h3><p>Universitet linkləri, cədvəl və Submit keçidi.</p><a class="button" href="tasks/task-1/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-1/README.md">README</a></article>
-        <article class="card"><h3>Task 2 - Haqqımda</h3><p>Profil, bacarıqlar, siyahılar, cədvəl və əlaqə forması.</p><a class="button" href="tasks/task-2/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-2/README.md">README</a></article>
-        <article class="card"><h3>Task 3 - Discover Azerbaijan</h3><p>Hero bölməsi, destination kartları və CSS laboratoriyaları.</p><a class="button" href="tasks/task-3/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-3/README.md">README</a></article>
-        <article class="card"><h3>Task 4 - CSS workshop</h3><p>İki hissə: Coffee House və Box Model/Outline Workshop.</p><a class="button" href="tasks/task-4/coffee-house.html">Coffee House</a><a class="button" href="tasks/task-4/box-model.html">Box Model</a></article>
+        <article class="card"><h3>Task 1 - Universitetlər</h3><p>Universitet linkləri, cədvəl və Submit keçidi.</p><a class="button" href="tasks/task-1/index.html">UI-ni aç</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/blob/main/tasks/task-1/index.html">Koda bax</a></article>
+        <article class="card"><h3>Task 2 - Haqqımda</h3><p>Profil, bacarıqlar, siyahılar, cədvəl və əlaqə forması.</p><a class="button" href="tasks/task-2/index.html">UI-ni aç</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/blob/main/tasks/task-2/index.html">Koda bax</a></article>
+        <article class="card"><h3>Task 3 - Discover Azerbaijan</h3><p>Hero bölməsi, destination kartları və CSS laboratoriyaları.</p><a class="button" href="tasks/task-3/index.html">UI-ni aç</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/blob/main/tasks/task-3/index.html">Koda bax</a></article>
+        <article class="card"><h3>Task 4 - CSS workshop</h3><p>İki hissə: Coffee House və Box Model/Outline Workshop.</p><a class="button" href="tasks/task-4/coffee-house.html">Coffee UI</a><a class="button" href="tasks/task-4/box-model.html">Box UI</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/tree/main/tasks/task-4">Kodlara bax</a></article>
     </div>
 
     <h2>Java taskları - terminalda işlədin</h2>
     <div class="grid">
-        <article class="card"><h3>Task 5</h3><p>Java dəyişənləri, casting, operatorlar və temperatur çevirməsi.</p><a class="button secondary" href="tasks/task-5/Task5.java">Java source</a></article>
-        <article class="card"><h3>Task 6</h3><p>Temperatur cədvəli və əlavə Java exercise paketi.</p><a class="button secondary" href="tasks/task-6/Task6.java">Temperature source</a><a class="button secondary" href="tasks/task-6/java-exercises/README.md">Exercises</a></article>
-        <article class="card"><h3>Task 7</h3><p>Student List, Average, Phone Book, Word Counter, Warehouse və Bank Account.</p><a class="button secondary" href="tasks/task-7/README.md">Task 7 README</a></article>
+        <article class="card"><h3>Task 5</h3><p>Java dəyişənləri, casting, operatorlar və temperatur çevirməsi.</p><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/blob/main/tasks/task-5/Task5.java">Task 5 kodu</a></article>
+        <article class="card"><h3>Task 6</h3><p>Temperatur cədvəli və əlavə Java exercise paketi.</p><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/tree/main/tasks/task-6">Task 6 kodları</a></article>
+        <article class="card"><h3>Task 7</h3><p>Student List, Average, Phone Book, Word Counter, Warehouse və Bank Account.</p><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/tree/main/tasks/task-7">Task 7 kodları</a></article>
     </div>
     <pre>git clone https://github.com/vincenttolaww/khazar.library.git
 cd khazar.library
@@ -41,7 +41,14 @@ javac -d out tasks/task-7/*.java
 java -cp out Task1</pre>
 
     <h2>Task 8 - Khazar Library Manager</h2>
-    <div class="card"><p>Spring Boot, Thymeleaf, REST API, validasiya və PostgreSQL Docker quruluşu.</p><pre>docker compose up --build</pre><a class="button" href="http://localhost:8080/books">Kitablar səhifəsi</a><a class="button secondary" href="http://localhost:8080/api/books">REST API</a><a class="button secondary" href="tasks/task-8/README.md">Task 8 README</a></div>
+    <div class="card"><p>Spring Boot, Thymeleaf, REST API, validasiya və PostgreSQL Docker quruluşu. IntelliJ IDEA və ya VS Code-da repository kökünü açın: <code>build.gradle</code>, <code>src/</code>, <code>Dockerfile</code> və <code>docker-compose.yml</code> burada görünür.</p><pre>docker compose up --build
+
+# və ya Gradle ilə:
+.\gradlew bootRun</pre><a class="button" href="http://localhost:8080/books">UI-ni aç</a><a class="button secondary" href="http://localhost:8080/api/books">REST API</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/tree/main/src">Spring kodlarına bax</a><a class="button secondary" href="https://github.com/vincenttolaww/khazar.library/blob/main/docker-compose.yml">Docker koduna bax</a></div>
+
+    <h2>Kodu kompüterdə açmaq</h2>
+    <div class="card"><p>Repository qovluğunu IntelliJ IDEA-da <strong>Open</strong> ilə, VS Code-da isə <strong>File → Open Folder</strong> ilə açın. CMD-dən VS Code istifadə edirsinizsə:</p><pre>cd /d C:\Users\Nuray\Downloads\demo\demo
+code .</pre><p>Müəllimə təqdimatda əvvəl bu launcher UI-ni, sonra hər taskın “Koda bax” linkini, Task 8 üçün isə IntelliJ/VS Code-dakı <code>src</code> qovluğunu və işləyən <code>http://localhost:8080/books</code> səhifəsini göstərin.</p><a class="button secondary" href="RUN_GUIDE.md">Tam run guide</a></div>
 </main>
 <footer>Repository: vincenttolaww/khazar.library</footer>
 </body>
