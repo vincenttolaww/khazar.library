@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haqqımda - Nuray</title>
+    <style>
+        :root { font-family: Arial, sans-serif; color: #263238; background: #eef3f6; }
+        body { margin: 0; padding: 28px; }
+        main { max-width: 920px; margin: auto; }
+        h1 { text-align: center; color: #3a6073; }
+        section, .contact, table { background: white; border-radius: 12px; padding: 22px; margin: 18px 0; box-shadow: 0 5px 18px #193b4a12; }
+        h2 { color: #3a6073; margin-top: 0; }
+        .profile { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+        ul, ol { line-height: 1.8; }
+        a { color: #17698a; font-weight: 700; }
+        table { width: 100%; border-collapse: collapse; padding: 0; overflow: hidden; }
+        th, td { border: 1px solid #b8c9d0; padding: 13px; text-align: left; }
+        th { background: #dcecf1; }
+        td { height: 34px; }
+        .photo { min-height: 140px; display: grid; place-items: center; border-radius: 10px; background: linear-gradient(135deg, #c5e4ed, #f1d2c1); color: #3a6073; font-weight: bold; }
+        form { display: grid; gap: 12px; max-width: 540px; margin: auto; }
+        label { font-weight: 700; }
+        input, textarea { display: block; width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #b8c9d0; border-radius: 6px; font: inherit; }
+        textarea { min-height: 90px; resize: vertical; }
+        button { border: 0; border-radius: 7px; padding: 11px 18px; background: #3a6073; color: white; font-weight: 700; cursor: pointer; }
+        @media (max-width: 650px) { body { padding: 14px; } .profile { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Haqqımda</h1>
+    <div class="profile">
+        <section><h2>Profil</h2><p>Adım Nuraydır, 18 yaşım var, Khazar Universitetinin tələbəsiyəm.</p></section>
+        <section><h2>Bacarıqlar</h2><ul><li>HTML</li><li>CSS</li><li>Proqramlaşdırma</li></ul></section>
+    </div>
+    <section><h2>Əlavə</h2><h3>3 peşə məqsədim</h3><ol><li>Proqramçı bacarıqlarımı artırmaq</li><li><em>Gələcəkdə öz təcrübəmi lecture şəklində çatdırmaq</em></li><li><strong>Game developer</strong></li></ol></section>
+    <section><h2>Sevimli 3 saytım</h2><ol><li><a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a></li><li><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a></li><li><a href="https://az.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li></ol><div class="photo">Şəxsi şəkil üçün yer</div></section>
+    <section><h2>Alış-veriş siyahım</h2><ul><li>Çörək</li><li>Süd</li><li>Yumurta</li><li>Alma</li><li>Pendir</li></ul></section>
+    <table><thead><tr><th>Məhsul</th><th>Say</th><th>Qiymət</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+    <section class="contact"><h2>Əlaqə</h2><form action="/contact" method="post"><label for="name">Ad:<input type="text" id="name" name="name"></label><label for="email">Email:<input type="email" id="email" name="email" required></label><label for="message">Mesaj:<textarea id="message" name="message"></textarea></label><button type="submit">Göndər</button></form></section>
+</main>
+</body>
+</html>
