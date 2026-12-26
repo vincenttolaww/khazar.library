@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nuray - Task Showcase</title>
+    <style>
+        * { box-sizing: border-box; } body { margin: 0; font-family: Arial, sans-serif; color: #1d2a3a; background: #f4f7fb; }
+        header { padding: 48px 24px; color: white; text-align: center; background: linear-gradient(135deg, #263f76, #3d8ba4); } h1 { margin: 0 0 10px; } header p { margin: 0; opacity: .9; }
+        main { max-width: 1000px; margin: 30px auto; padding: 0 20px; } h2 { color: #263f76; margin-top: 34px; } .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+        .card { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 5px 18px #1b365d12; border: 1px solid #e3eaf3; } .card h3 { margin-top: 0; color: #263f76; } .card p { line-height: 1.5; color: #627087; }
+        a.button { display: inline-block; padding: 10px 14px; border-radius: 7px; background: #2768cf; color: white; text-decoration: none; font-weight: bold; margin: 4px 4px 0 0; } a.button.secondary { background: #e9f0fc; color: #2768cf; }
+        code, pre { font-family: Consolas, monospace; } pre { overflow-x: auto; padding: 14px; border-radius: 8px; color: #eaf2ff; background: #172238; line-height: 1.5; } footer { text-align: center; padding: 30px; color: #71809a; }
+    </style>
+</head>
+<body>
+<header><h1>Nuray - Java, HTML və CSS taskları</h1><p>Müəllim üçün bütün işlərin nümayiş səhifəsi</p></header>
+<main>
+    <h2>HTML və CSS taskları - birbaşa açın</h2>
+    <div class="grid">
+        <article class="card"><h3>Task 1 - Universitetlər</h3><p>Universitet linkləri, cədvəl və Submit keçidi.</p><a class="button" href="tasks/task-1/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-1/README.md">README</a></article>
+        <article class="card"><h3>Task 2 - Haqqımda</h3><p>Profil, bacarıqlar, siyahılar, cədvəl və əlaqə forması.</p><a class="button" href="tasks/task-2/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-2/README.md">README</a></article>
+        <article class="card"><h3>Task 3 - Discover Azerbaijan</h3><p>Hero bölməsi, destination kartları və CSS laboratoriyaları.</p><a class="button" href="tasks/task-3/index.html">İşlək səhifəni aç</a><a class="button secondary" href="tasks/task-3/README.md">README</a></article>
+        <article class="card"><h3>Task 4 - CSS workshop</h3><p>İki hissə: Coffee House və Box Model/Outline Workshop.</p><a class="button" href="tasks/task-4/coffee-house.html">Coffee House</a><a class="button" href="tasks/task-4/box-model.html">Box Model</a></article>
+    </div>
+
+    <h2>Java taskları - terminalda işlədin</h2>
+    <div class="grid">
+        <article class="card"><h3>Task 5</h3><p>Java dəyişənləri, casting, operatorlar və temperatur çevirməsi.</p><a class="button secondary" href="tasks/task-5/Task5.java">Java source</a></article>
+        <article class="card"><h3>Task 6</h3><p>Temperatur cədvəli və əlavə Java exercise paketi.</p><a class="button secondary" href="tasks/task-6/Task6.java">Temperature source</a><a class="button secondary" href="tasks/task-6/java-exercises/README.md">Exercises</a></article>
+        <article class="card"><h3>Task 7</h3><p>Student List, Average, Phone Book, Word Counter, Warehouse və Bank Account.</p><a class="button secondary" href="tasks/task-7/README.md">Task 7 README</a></article>
+    </div>
+    <pre>git clone https://github.com/vincenttolaww/khazar.library.git
+cd khazar.library
+mkdir out
+javac -d out tasks/task-5/Task5.java
+java -cp out Task5
+
+# Task 7 üçün bütün fayllar:
+javac -d out tasks/task-7/*.java
+java -cp out Task1</pre>
+
+    <h2>Task 8 - Khazar Library Manager</h2>
+    <div class="card"><p>Spring Boot, Thymeleaf, REST API, validasiya və PostgreSQL Docker quruluşu.</p><pre>docker compose up --build</pre><a class="button" href="http://localhost:8080/books">Kitablar səhifəsi</a><a class="button secondary" href="http://localhost:8080/api/books">REST API</a><a class="button secondary" href="tasks/task-8/README.md">Task 8 README</a></div>
+</main>
+<footer>Repository: vincenttolaww/khazar.library</footer>
+</body>
+</html>
