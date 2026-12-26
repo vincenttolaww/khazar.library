@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Azerbaijan</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, sans-serif; background: #f7f5f0; color: #24323d; font-size: 14px; }
+        .hero { height: 220px; position: relative; overflow: hidden; background: linear-gradient(#987b67,#d5a47e); border-bottom: 5px solid #ef3047; }
+        .sun { position: absolute; width: 72px; height: 72px; background: #ffd34d; border-radius: 50%; top: 22px; right: 72px; }
+        .mountain { position: absolute; bottom: 24px; background: #29495b; clip-path: polygon(0 100%,50% 0,100% 100%); }
+        .m1 { width: 230px; height: 210px; left: -60px; } .m2 { width: 390px; height: 235px; left: 130px; } .m3 { width: 300px; height: 180px; right: 10px; }
+        .front { position: absolute; inset: auto -30px 0; height: 95px; background: #386e96; clip-path: polygon(0 48%,7% 20%,20% 68%,31% 12%,43% 65%,54% 15%,68% 63%,78% 28%,90% 70%,100% 42%,100% 100%,0 100%); }
+        .hero-content { position: absolute; z-index: 2; width: 100%; text-align: center; top: 70px; color: #fff; } .hero-content h1 { margin: 0; font-size: 32px; }
+        nav { height: 46px; background: #162734; display: flex; justify-content: center; gap: 36px; align-items: center; } nav a { color: #fff; text-decoration: none; font-size: 12px; }
+        main { width: 680px; max-width: calc(100% - 32px); margin: 25px auto 45px; } section { margin-top: 26px; }
+        .section-title { color: #27556e; font-size: 18px; padding-bottom: 7px; border-bottom: 2px solid #28a9c2; }
+        .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; } .card { min-height: 140px; padding: 22px 14px; background: #fff; border: 3px solid #2caac2; border-radius: 7px; }
+        .card:nth-child(2) { border-color: #d84b5b; border-style: dashed; } .card:nth-child(3) { border-color: #559a3d; } .card h3 { color: #315a70; margin: 0 0 12px; }
+        .badge { display: inline-block; background: #172734; color: #fff; font-size: 11px; padding: 4px 8px; border-radius: 10px; margin-top: 12px; }
+        .note,.warning { margin-top: 12px; padding: 12px; font-size: 12px; } .note { background: #dff6fc; border-left: 4px solid #18abc8; } .warning { background: #fffbc8; border-left: 4px solid #f1d729; }
+        .gallery,.widths { display: grid; grid-template-columns: repeat(6,1fr); gap: 9px; } .demo { height: 42px; background: #fff; display: grid; place-items: center; font-size: 11px; }
+        .dotted { border: 3px dotted #619f4b; } .dashed { border: 3px dashed #619f4b; } .solid { border: 3px solid #609c45; } .double { border: 4px double #6b6b6b; } .groove { border: 4px groove #619f4b; } .ridge { border: 4px ridge #619f4b; } .inset { border: 4px inset #71c955; } .outset { border: 4px outset #71c955; }
+        .w1 { border: 1px solid #aaa; } .w2 { border: 2px solid #333; } .w3 { border: 4px solid #333; } .w4 { border-width: 4px 4px 8px 8px; border-style: solid; } .w5 { border: 2px solid; border-color: #25aac1 #25aac1 #559b3c; } .w6 { border-bottom: 3px solid #db4356; }
+        .rounded { display: grid; grid-template-columns: repeat(5,1fr); gap: 9px; margin-top: 12px; } .r5 { border: 2px solid #273641; border-radius: 5px; } .r20 { border: 2px solid #273641; border-radius: 20px; } .pill { border: 2px solid #273641; border-radius: 30px; } .circle { border: 2px solid #273641; border-radius: 50%; height: 92px; } .leaf { border: 2px solid #62a246; border-radius: 25px 0; }
+        .color-row,.bg-row,.opacity-row { display: grid; gap: 9px; } .color-row { grid-template-columns: repeat(6,1fr); padding: 8px; background: #fff; } .color { height: 72px; display: grid; place-items: center; text-align: center; color: #fff; font-size: 11px; border-radius: 3px; }
+        .tomato { background: #ef3f42; } .hex { background: #0092bc; } .rgb { background: #0aa85b; } .hsl { background: #d72d55; } .rgba { background: rgba(100,90,70,.5); } .hsla { background: rgba(70,120,170,.3); color: #222; }
+        .flag { width: 181px; height: 91px; } .flag div { height: 33.33%; } .blue { background: #12b4d3; } .red { background: #ed3348; } .green { background: #4c9e35; }
+        .bg-row { grid-template-columns: repeat(5,1fr); } .bg-demo { height: 84px; border: 1px solid #333; display: grid; place-items: center; font-size: 11px; background: #ffd264; } .repeat { background-image: linear-gradient(45deg,transparent 42%,#d66b52 43% 48%,transparent 49%); background-size: 24px 24px; } .no-repeat { background-repeat: no-repeat; }
+        .opacity-row { grid-template-columns: repeat(4,1fr); margin-top: 12px; } .opacity { height: 40px; display: grid; place-items: center; color: #fff; font-weight: bold; } .o1 { background: #f02e43; } .o6 { background: rgba(240,46,67,.6); } .o3 { background: rgba(240,46,67,.3); color: #555; } .or { background: rgba(240,46,67,.3); color: #333; }
+        .code-box { padding: 12px; margin-top: 9px; border-radius: 4px; } .external { background: #dff5fc; border: 2px solid #28a9c2; } .internal { background: #218d51; color: #fff; } .inline { background: #7041a0; color: #fff; border: 2px dotted #f3d33d; }
+        @media(max-width:650px) { .cards { grid-template-columns: 1fr; } .gallery,.widths,.rounded,.color-row { grid-template-columns: repeat(3,1fr); } .bg-row { grid-template-columns: repeat(2,1fr); } nav { gap: 14px; } }
+    </style>
+</head>
+<body>
+<header class="hero"><div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="mountain m3"></div><div class="front"></div><div class="hero-content"><h1>Discover Azerbaijan</h1><p>The Land of Fire — a CSS travel guide</p></div></header>
+<nav><a href="#destinations">Destinations</a><a href="#borders">Border Gallery</a><a href="#colors">Color Lab</a><a href="#backgrounds">Background Lab</a><a href="#how-to">How To</a></nav>
+<main>
+    <section id="destinations"><h2 class="section-title">Top Destinations</h2><div class="cards"><article class="card"><h3>Baku</h3><p>The capital on the Caspian Sea, famous for the Flame Towers and the Old City.</p><span class="badge">Capital</span></article><article class="card"><h3>Sheki</h3><p>Home of the Khan's Palace with its beautiful shebeke stained-glass windows.</p><span class="badge">History</span></article><article class="card"><h3>Gabala</h3><p>Green mountains, lakes and cable cars at the foot of the Greater Caucasus.</p><span class="badge">Nature</span></article></div><div class="note"><strong>Note:</strong> Best time to visit is from April to June or September to October.</div><div class="warning"><strong>Warning:</strong> Mountain roads can be closed in winter — check before you travel!</div></section>
+    <section id="borders"><h2 class="section-title">Border Style Gallery</h2><div class="gallery"><div class="demo dotted">dotted</div><div class="demo dashed">dashed</div><div class="demo solid">solid</div><div class="demo double">double</div><div class="demo groove">groove</div><div class="demo ridge">ridge</div><div class="demo inset">inset</div><div class="demo outset">outset</div></div><h3>Border Width &amp; Sides</h3><div class="widths"><div class="demo w1">thin</div><div class="demo w2">medium</div><div class="demo w3">thick</div><div class="demo w4">different widths</div><div class="demo w5">different colors</div><div class="demo w6">bottom only</div></div><h3>Rounded Borders</h3><div class="rounded"><div class="demo r5">radius 5px</div><div class="demo r20">radius 20px</div><div class="demo pill">pill</div><div class="demo circle">circle</div><div class="demo leaf">leaf</div></div></section>
+    <section id="colors"><h2 class="section-title">Color Lab</h2><div class="color-row"><div class="color tomato">Name<br>tomato</div><div class="color hex">HEX<br>#0092bc</div><div class="color rgb">RGB<br>rgb(0,175,80)</div><div class="color hsl">HSL<br>hsl(350,80%,45%)</div><div class="color rgba">RGBA<br>alpha 0.5</div><div class="color hsla">HSLA<br>alpha 0.3</div></div><h3>Azerbaijan Flag</h3><div class="flag"><div class="blue"></div><div class="red"></div><div class="green"></div></div></section>
+    <section id="backgrounds"><h2 class="section-title">Background Lab</h2><div class="bg-row"><div class="bg-demo repeat">repeat</div><div class="bg-demo repeat">repeat-x</div><div class="bg-demo repeat">repeat-y</div><div class="bg-demo no-repeat">no-repeat</div><div class="bg-demo">shorthand</div></div><div class="opacity-row"><div class="opacity o1">opacity 1</div><div class="opacity o6">opacity 0.6</div><div class="opacity o3">opacity 0.3</div><div class="opacity or">rgba 0.3</div></div></section>
+    <section id="how-to"><h2 class="section-title">Three Ways to Insert CSS</h2><div class="code-box external">External style sheet</div><div class="code-box internal">Internal &lt;style&gt; element</div><div class="code-box inline">Inline style attribute</div></section>
+</main>
+</body>
+</html>
